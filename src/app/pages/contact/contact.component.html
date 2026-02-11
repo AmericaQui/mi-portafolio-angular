@@ -1,0 +1,71 @@
+<section class="contact">
+  <h2>Contacto</h2>
+
+  <p class="success" *ngIf="enviado">
+    Gracias por tu mensaje, te responderé pronto
+  </p>
+
+  <form #form="ngForm" (ngSubmit)="enviar()" novalidate>
+
+    <!-- Nombre -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Nombre</mat-label>
+      <input
+        matInput
+        type="text"
+        name="nombre"
+        [(ngModel)]="nombre"
+        #nombreCtrl="ngModel"
+        required
+      />
+      <mat-error *ngIf="nombreCtrl.invalid && nombreCtrl.touched">
+        El nombre es obligatorio
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Email -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Correo electrónico</mat-label>
+      <input
+        matInput
+        type="email"
+        name="email"
+        [(ngModel)]="email"
+        #emailCtrl="ngModel"
+        required
+        email
+      />
+      <mat-error *ngIf="emailCtrl.invalid && emailCtrl.touched">
+        Ingresa un correo válido
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Mensaje -->
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Mensaje</mat-label>
+      <textarea
+        matInput
+        name="mensaje"
+        [(ngModel)]="mensaje"
+        #mensajeCtrl="ngModel"
+        required
+        rows="4"
+      ></textarea>
+      <mat-error *ngIf="mensajeCtrl.invalid && mensajeCtrl.touched">
+        El mensaje no puede estar vacío
+      </mat-error>
+    </mat-form-field>
+
+    <!-- Botón -->
+    <button
+      mat-raised-button
+      color="primary"
+      type="submit"
+      [disabled]="form.invalid"
+      class="full-width"
+    >
+      Enviar
+    </button>
+
+  </form>
+</section>

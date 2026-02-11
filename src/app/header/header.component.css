@@ -1,0 +1,45 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: white;
+  box-shadow: 0 4px 20px rgba(249, 168, 212, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ec4899;
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #6b7280;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+nav a:hover {
+  color: #ec4899;
+}
+
+nav a.active {
+  color: #ec4899;
+}
+
+nav a.active::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #f9a8d4;
+  box-shadow: 0 0 8px #f9a8d4;
+}

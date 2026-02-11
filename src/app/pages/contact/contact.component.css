@@ -1,0 +1,90 @@
+body {
+  background: linear-gradient(135deg, #fff1f7, #ffe4f0, #fff5fa);
+}
+
+.contact {
+  max-width: 480px;
+  margin: 90px auto;
+  padding: 45px;
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    0 10px 40px rgba(255, 182, 193, 0.5),
+    0 0 60px rgba(255, 192, 203, 0.4);
+
+  text-align: center;
+  animation: floatIn 0.8s ease;
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 35px;
+  font-weight: 500;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, #f472b6, #fb7185);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline {
+  border-color: #f9a8d4 !important;
+  box-shadow: 0 0 12px rgba(249, 168, 212, 0.6);
+}
+
+:host ::ng-deep .mat-mdc-form-field-infix {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}
+
+button {
+  border-radius: 40px !important;
+  font-weight: 500;
+  letter-spacing: 1px;
+  padding: 14px !important;
+
+  background: linear-gradient(90deg, #f9a8d4, #fb7185) !important;
+  box-shadow: 0 10px 25px rgba(244, 114, 182, 0.5);
+
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(244, 114, 182, 0.6);
+}
+
+.success {
+  background: rgba(255, 240, 246, 0.9);
+  color: #be185d;
+  padding: 16px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+  font-size: 14px;
+
+  box-shadow: 0 5px 20px rgba(255, 182, 193, 0.5);
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

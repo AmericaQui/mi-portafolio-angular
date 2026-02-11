@@ -1,0 +1,14 @@
+<section class="projects">
+    <h2>Mis proyectos</h2>
+
+    <div class="grid">
+        <div class="card" *ngFor="let proyecto of proyectos">
+            <img src="assets/images/proyecto.jpg" alt="Proyecto">
+
+            <div class="overlay">
+                <h3> {{ proyecto.titulo }} </h3>
+                <p> {{ proyecto.descripcion }} </p>
+            </div>
+        </div>
+    </div>
+</section>
